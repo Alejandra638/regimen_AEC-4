@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acuerdos Escolares de Convivencia | 3.er año</title>
+<style>
+:root{--azul:#214f7b;--azul2:#eaf3fb;--verde:#2f6b57;--verde2:#e9f6f0;--amarillo:#fff4cc;--rojo:#9f2f3f;--rojo2:#fdecef;--gris:#f5f6f8;--texto:#263238;--borde:#d9e0e6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#f1f4f7;line-height:1.65}
+header{background:linear-gradient(135deg,#173f65,#2b6c8d);color:white;padding:3.8rem 1.2rem 3rem;text-align:center}header h1{max-width:950px;margin:0 auto .7rem;font-size:clamp(2rem,5vw,3.7rem);line-height:1.08}header p{max-width:790px;margin:auto;font-size:1.1rem;opacity:.96}.tag{display:inline-block;margin-top:1rem;background:#ffffff24;border:1px solid #ffffff55;border-radius:999px;padding:.35rem .85rem;font-weight:700}
+.layout{max-width:1200px;margin:auto;display:grid;grid-template-columns:270px minmax(0,1fr);gap:1.3rem;padding:1.3rem}.menu{position:sticky;top:1rem;align-self:start;background:white;border:1px solid var(--borde);border-radius:16px;padding:1rem;box-shadow:0 8px 25px #24415b12}.menu h2{font-size:1rem;margin:.1rem 0 .7rem;color:var(--azul)}.menu a{display:block;color:#334e63;text-decoration:none;padding:.42rem .5rem;border-radius:8px;font-size:.92rem}.menu a:hover{background:var(--azul2);color:var(--azul)}main{min-width:0}.card{background:white;border:1px solid var(--borde);border-radius:18px;padding:clamp(1.15rem,3vw,2rem);margin-bottom:1.3rem;box-shadow:0 8px 24px #24415b0e}.card h2{color:var(--azul);line-height:1.2;margin-top:0;font-size:clamp(1.45rem,3vw,2.05rem)}.card h3{color:var(--verde);margin-top:1.6rem}.lead{font-size:1.12rem}.idea,.clave,.alerta,.nota{border-radius:12px;padding:1rem 1.1rem;margin:1.2rem 0}.idea{background:var(--azul2);border-left:5px solid var(--azul)}.clave{background:var(--verde2);border-left:5px solid var(--verde)}.alerta{background:var(--rojo2);border-left:5px solid var(--rojo)}.nota{background:var(--amarillo);border-left:5px solid #d8a600}.idea strong,.clave strong,.alerta strong,.nota strong{display:block;margin-bottom:.25rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.mini{background:var(--gris);border:1px solid var(--borde);border-radius:13px;padding:1rem}.mini h3{margin:.05rem 0 .45rem;font-size:1.05rem}.pill{display:inline-block;padding:.15rem .55rem;border-radius:999px;background:var(--azul2);color:var(--azul);font-weight:750;font-size:.83rem;margin:.1rem}.steps{counter-reset:paso;list-style:none;padding:0}.steps li{counter-increment:paso;margin:.8rem 0;padding:.8rem 1rem .8rem 3.5rem;background:var(--gris);border-radius:12px;position:relative}.steps li:before{content:counter(paso);position:absolute;left:1rem;top:.75rem;width:1.8rem;height:1.8rem;border-radius:50%;display:grid;place-items:center;background:var(--azul);color:white;font-weight:bold}ul{padding-left:1.3rem}li{margin:.4rem 0}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}th,td{border:1px solid var(--borde);padding:.75rem;text-align:left;vertical-align:top}th{background:var(--azul2);color:var(--azul)}details{border:1px solid var(--borde);border-radius:12px;padding:.75rem 1rem;margin:.65rem 0;background:#fff}summary{cursor:pointer;font-weight:750;color:var(--azul)}.glosario dt{font-weight:800;color:var(--azul);margin-top:.8rem}.glosario dd{margin-left:0}.checklist{list-style:none;padding:0}.checklist li:before{content:"✓";color:var(--verde);font-weight:900;margin-right:.55rem}.preguntas li{margin:.65rem 0}.fuente{font-size:.88rem;color:#52616b}
+.comparacion{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}.comparacion>div{border:2px solid var(--borde);border-radius:14px;padding:1rem}.comparacion h3{margin-top:0}.flecha{text-align:center;font-size:1.6rem;font-weight:900;color:var(--azul)}
+.criterios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.criterio{background:var(--gris);border:1px solid var(--borde);border-radius:12px;padding:.85rem}.criterio strong{display:block;color:var(--azul)}
+.quiz-intro{background:var(--amarillo);border-left:5px solid #d8a600;border-radius:12px;padding:1rem;margin:1rem 0}.question{border:1px solid var(--borde);border-radius:14px;padding:1rem;margin:1rem 0;background:#fff}.question h3{margin:.1rem 0 .65rem;color:var(--texto);font-size:1.04rem}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.options label{display:flex;gap:.5rem;align-items:flex-start;border:1px solid var(--borde);border-radius:10px;padding:.65rem;cursor:pointer;background:var(--gris)}.options label:hover{background:var(--azul2)}.feedback{display:none;margin-top:.75rem;padding:.75rem;border-radius:10px}.feedback.ok{display:block;background:var(--verde2);border-left:4px solid var(--verde)}.feedback.bad{display:block;background:var(--rojo2);border-left:4px solid var(--rojo)}.quiz-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}.btn{border:0;border-radius:10px;padding:.75rem 1rem;font-weight:800;cursor:pointer}.btn-primary{background:var(--azul);color:white}.btn-secondary{background:#e7ebef;color:var(--texto)}.score{font-size:1.1rem;font-weight:800;padding:.9rem;border-radius:12px;display:none}.score.show{display:block;background:var(--azul2);color:var(--azul)}footer{text-align:center;padding:2rem;color:#5d6971}.top{position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--azul);color:white;text-decoration:none;box-shadow:0 6px 18px #0003;font-weight:bold}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.menu{position:relative;top:0}.grid,.comparacion,.criterios,.options{grid-template-columns:1fr}}
+@media print{body{background:white}.menu,.top{display:none}.layout{display:block;padding:0}.card{box-shadow:none;break-inside:avoid}header{padding:2rem 1rem}}
+</style>
+</head>
+<body id="inicio">
+<header>
+  <h1>Acuerdos Escolares de Convivencia</h1>
+  <p>El Régimen Académico explicado con palabras sencillas, sin perder la información importante.</p>
+  <span class="tag">Material para estudiantes de 3.er año</span>
+</header>
+<div class="layout">
+<nav class="menu" aria-label="Índice">
+<h2>Índice</h2>
+<a href="#que-son">1. ¿Qué son los AEC?</a><a href="#elaboracion">2. Cómo se elaboran</a><a href="#principios">3. Principios y objetivos</a><a href="#normas">4. AEC y normas: diferencia</a><a href="#roles">5. Responsabilidades</a><a href="#transgresiones">6. Cuando se incumple una norma</a><a href="#garantias">7. Derechos y garantías</a><a href="#contexto">8. Cómo se analiza una transgresión</a><a href="#categorias">9. Categorías de transgresiones</a><a href="#practica">10. Práctica autocorregible</a><a href="#medidas">11. Medidas y formas de intervención</a><a href="#esi">12. Participación estudiantil y ESI</a><a href="#glosario">13. Palabras importantes</a><a href="#recordar">14. Síntesis final</a>
+</nav>
+<main>
+<section class="card" id="que-son">
+<h2>1. ¿Qué son los Acuerdos Escolares de Convivencia?</h2>
+<p class="lead">Los <strong>Acuerdos Escolares de Convivencia (AEC)</strong> son el conjunto de normas, valores, compromisos y formas de actuar que orientan la convivencia en una escuela.</p>
+<p>Se basan en reconocer que las y los adolescentes son <strong>personas con derechos</strong>. Por eso, toda decisión escolar debe tener como guía principal su bienestar, su protección, su educación y su desarrollo.</p>
+<p>Los AEC comprometen a <strong>toda la comunidad educativa</strong>: coordinadores de área y territoriales, secretarías técnicas, equipo de gestión, docentes, estudiantes, equipos de apoyo a la inclusión y de acompañamiento institucional, familias y personal no docente.</p>
+<div class="idea"><strong>No son solamente una lista de prohibiciones.</strong>Además de poner límites, proponen valores y sirven como herramienta para enseñar y aprender a convivir dentro del aula y de la escuela.</div>
+<p>También establecen un marco común para crear pautas de relación y cuidado adecuadas a la realidad de cada escuela. Esas pautas deben ser construidas, conocidas y compartidas por todas las personas que integran la comunidad educativa.</p>
+<h3>¿Cómo se convierten en un documento oficial?</h3>
+<ul>
+<li>Cada escuela secundaria debe escribir sus AEC en un documento.</li>
+<li>Debe revisarlos periódicamente. No pueden pasar más de <strong>tres ciclos lectivos</strong> sin una revisión.</li>
+<li>El documento es analizado por una Comisión Evaluadora designada por organismos educativos provinciales.</li>
+<li>La comisión revisa si los acuerdos respetan el marco establecido y puede hacer recomendaciones.</li>
+<li>Luego se aprueban mediante una norma oficial.</li>
+</ul>
+<div class="clave"><strong>En pocas palabras</strong>Los AEC explican cómo queremos convivir, qué debemos cuidar, qué responsabilidades tenemos y cómo resolver los conflictos sin perder de vista los derechos de nadie.</div>
+</section>
+
+<section class="card" id="elaboracion">
+<h2>2. Pautas para elaborar y actualizar los AEC</h2>
+<p>La educación es un <strong>bien público</strong> y un <strong>derecho personal y social</strong> garantizado por el Estado. La escuela debe ayudar a construir una sociedad más justa, solidaria y democrática.</p>
+<p>También debe garantizar el acceso a los Derechos Humanos, especialmente a la vida, la justicia, la libertad, la solidaridad, la integridad y la dignidad. Debe proteger a todas las personas frente a la discriminación, la violencia, el abuso y el maltrato.</p>
+<p>Los AEC forman parte del Proyecto Educativo de la escuela. Buscan enseñar a convivir y formar una ciudadanía crítica, capaz de conocer sus derechos, respetar la diversidad y tomar decisiones responsables. Por eso, su elaboración y actualización deben relacionarse con la vida institucional y con lo que se enseña en las distintas materias.</p>
+<p>Todas las personas de la comunidad educativa son <strong>corresponsables</strong>: cada una tiene una parte de responsabilidad en la construcción y aplicación de los acuerdos.</p>
+<h3>La autoridad docente</h3>
+<p>La autoridad pedagógica democrática se construye mediante el diálogo, el reconocimiento y la valoración de otras personas. Docentes y estudiantes no tienen el mismo rol: las y los docentes tienen una responsabilidad especial de enseñanza, orientación y cuidado.</p>
+<p>Esto no significa que los estudiantes no tengan voz. El rol docente incluye crear espacios de escucha verdadera. Cada persona cumple funciones diferentes, pero esas funciones deben complementarse con apertura, compromiso y respeto mutuo.</p>
+<p>Los AEC deben ayudar a que las trayectorias escolares de los estudiantes puedan sostenerse y a que los docentes desarrollen su trabajo en buenas condiciones.</p>
+<h3>Tres acciones necesarias</h3>
+<ol class="steps">
+<li><strong>Planificar:</strong> la escuela organiza con anticipación las distintas instancias de trabajo. El diálogo es la herramienta principal para intercambiar ideas y llegar a acuerdos. También deben planificarse encuentros con las familias.</li>
+<li><strong>Compartir y construir entre todos:</strong> los acuerdos deben elaborarse con la participación de coordinadores, secretarías técnicas, equipo de gestión, docentes, estudiantes, equipos de apoyo, familias y personal no docente.</li>
+<li><strong>Revisar:</strong> después de trabajar y compartir la propuesta, toda la comunidad educativa debe poder conocerla, opinar y realizar los ajustes necesarios.</li>
+</ol>
+</section>
+
+<section class="card" id="principios">
+<h2>3. Principios, criterios y objetivos de los AEC</h2>
+<p>El contenido de los acuerdos debe respetar las siguientes ideas:</p>
+<div class="grid">
+<div class="mini"><h3>Convivencia y reparación</h3><p>Los conflictos deben abordarse desde la convivencia y mediante prácticas restaurativas, es decir, buscando comprender lo ocurrido, asumir responsabilidades y reparar los daños.</p></div>
+<div class="mini"><h3>Normas y consecuencias</h3><p>Respetar las normas y comprender las consecuencias de incumplirlas forma parte del aprendizaje social que brinda la escuela como espacio público regulado por el Estado.</p></div>
+<div class="mini"><h3>Dignidad e intimidad</h3><p>Todas las personas tienen derecho a que se respete su dignidad, su vida privada y su intimidad.</p></div>
+<div class="mini"><h3>Sin discriminación ni violencia</h3><p>Debe rechazarse de forma clara cualquier discriminación, hostigamiento, violencia o exclusión en la vida cotidiana.</p></div>
+<div class="mini"><h3>Respeto por la diversidad</h3><p>Deben respetarse los valores, creencias, identidades y culturas de todas las personas, dentro de las leyes nacionales.</p></div>
+<div class="mini"><h3>Prevenir y actuar</h3><p>Las prácticas restaurativas pueden usarse después de un conflicto y también antes, para prevenirlo y construir relaciones más sanas.</p></div>
+<div class="mini"><h3>Cuidado de lo común</h3><p>Se debe cuidar el edificio escolar, el equipamiento y todos los materiales de uso compartido.</p></div>
+<div class="mini"><h3>Aprender de los conflictos</h3><p>Los conflictos y la forma de resolverlos pueden convertirse en oportunidades de reflexión y aprendizaje.</p></div>
+<div class="mini"><h3>Consecuencias educativas</h3><p>Las consecuencias de una transgresión deben tener un sentido pedagógico: enseñar y ayudar a asumir responsabilidades.</p></div>
+<div class="mini"><h3>Reconocer y reparar</h3><p>Quien daña u ofende a una persona o a un bien de la escuela debe reconocer lo ocurrido y participar en su reparación.</p></div>
+</div>
+</section>
+
+<section class="card" id="normas">
+<h2>4. ¿Los AEC y las normas de convivencia son lo mismo?</h2>
+<p class="lead"><strong>No son exactamente lo mismo.</strong> Están relacionados, pero una cosa forma parte de la otra.</p>
+<div class="comparacion">
+<div><h3>Acuerdos Escolares de Convivencia (AEC)</h3><p>Son el <strong>marco completo</strong> que organiza la convivencia de una escuela. Incluyen los valores que se quieren promover, los derechos, las responsabilidades, las formas de participación, las normas concretas, la manera de analizar los conflictos y las medidas que pueden adoptarse.</p><p>Responden a la pregunta: <strong>“¿Cómo queremos convivir en esta escuela?”</strong></p></div>
+<div><h3>Normas de convivencia</h3><p>Son las <strong>reglas concretas</strong> que forman parte de los AEC y orientan las acciones cotidianas. Por ejemplo: respetar la intimidad, no discriminar, cuidar los materiales y resolver los conflictos sin violencia.</p><p>Responden a la pregunta: <strong>“¿Qué debemos hacer o evitar para lograr esa convivencia?”</strong></p></div>
+</div>
+<div class="clave"><strong>Relación entre ambas ideas</strong>Los AEC son el documento y el marco general. Las normas de convivencia son una parte de ese marco. Por eso, puede decirse que <strong>todas las normas están dentro de los AEC, pero los AEC contienen mucho más que normas</strong>.</div>
+<p>Las normas forman un sistema de reglas y sentidos compartidos que permite organizar la vida escolar. Cada escuela las acuerda con la participación de su comunidad y de acuerdo con su Proyecto Educativo.</p>
+<div class="alerta"><strong>Las normas escolares tienen límites.</strong>No pueden contradecir los tratados internacionales, la Constitución Nacional, las leyes nacionales o provinciales ni otras normas vigentes. Si lo hicieran, dejarían de ser democráticas.</div>
+<p>El respeto a las normas no debe construirse por miedo. Debe surgir del acuerdo, la solidaridad, la cooperación y la valoración de las demás personas.</p>
+</section>
+
+<section class="card" id="roles">
+<h2>5. ¿Qué responsabilidad tiene cada integrante de la comunidad?</h2>
+<details open><summary>Coordinadores de Área, Secretarías Técnicas y Coordinadores Territoriales</summary><p>Identifican las necesidades del contexto social y educativo relacionadas con la convivencia. Conectan las políticas educativas con la realidad de cada territorio, facilitan el trabajo dentro de las escuelas y articulan entre diferentes colegios.</p><p>También favorecen el diálogo y el intercambio de experiencias, gestionan información sobre programas de convivencia, construyen estrategias para prevenir y resolver conflictos y garantizan que las escuelas elaboren sus AEC.</p></details>
+<details><summary>Equipo de Gestión</summary><p>Debe mantener la coherencia entre las políticas educativas, el proyecto de la escuela y la convivencia escolar. Organiza, convoca y coordina los espacios de participación para elaborar y actualizar los acuerdos.</p><p>Además, sigue su aplicación, controla que cada integrante cumpla sus responsabilidades y participa en el Consejo Escolar de Convivencia (CEC).</p></details>
+<details><summary>Equipos de Apoyo a la Inclusión y de Acompañamiento Institucional</summary><p>Proponen formas de intervención que ayuden a mejorar la convivencia. Participan en conflictos individuales o grupales y aportan herramientas profesionales para que directivos, docentes, estudiantes y familias puedan desarrollar estrategias concretas.</p></details>
+<details><summary>Profesoras y profesores</summary><p>Este grupo incluye docentes de las materias, auxiliares docentes, coordinadores de curso y ciclo, docentes de los EATE y del TOYEA.</p><p>Deben crear propuestas de enseñanza que favorezcan el trabajo solidario, respetuoso y cooperativo. También deben estimular la participación y enseñar a escuchar, expresar ideas con claridad, intercambiar opiniones y aprovechar las devoluciones.</p><p>Quienes acompañan las trayectorias escolares deben generar espacios de intercambio y resolución no violenta de conflictos, garantizar el respeto por los AEC y asumir su responsabilidad de cuidado. Los distintos perfiles docentes participan del CEC.</p></details>
+<details><summary>Estudiantes</summary><p>Participan en el Consejo de Aula (CA), en el Consejo Escolar de Convivencia (CEC) y en la creación y actualización de las normas. Promueven el diálogo, la resolución no violenta de conflictos y proyectos colectivos basados en el respeto, la solidaridad y la justicia.</p></details>
+<details><summary>Familias</summary><p>Madres, padres, tutores, cuidadores u otras personas responsables acompañan el recorrido escolar y promueven la resolución no violenta de los conflictos. Participan realmente en el CEC y aportan sus conocimientos y experiencias para construir y actualizar los AEC.</p></details>
+<details><summary>Personal no docente</summary><p>Participa en el CEC, en la creación y actualización de las normas y aporta sus conocimientos para construir los acuerdos.</p></details>
+</section>
+
+<section class="card" id="transgresiones">
+<h2>6. ¿Qué sucede cuando se incumple una norma?</h2>
+<p>Incumplir una norma se llama <strong>transgresión</strong>. Las transgresiones deben analizarse desde una perspectiva de derechos, pero también de responsabilidad.</p>
+<p>Las prácticas restaurativas buscan resolver los conflictos involucrando no solo a las personas directamente afectadas, sino también a quienes puedan ayudar a reparar las relaciones dañadas y prevenir problemas futuros.</p>
+<div class="idea"><strong>Responsabilizarse no significa solamente recibir una sanción.</strong>Significa comprender el daño causado, reconocer cómo afectaron nuestras acciones a otras personas y participar en una forma adecuada de reparación.</div>
+<p>El objetivo final es que cada persona reconozca sus obligaciones y que se fortalezcan las relaciones. El conflicto se entiende como una situación entre personas que puede convertirse en una oportunidad para aprender y reparar.</p>
+<p>La persona que cometió la transgresión debe poder participar en la propuesta de reparación. También pueden intervenir integrantes de la comunidad educativa u otras personas de la sociedad que actúen como referentes positivos para resolver el conflicto sin violencia.</p>
+<p>La escuela debe evitar la impunidad: una transgresión no puede quedar como si nada hubiera ocurrido. Al mismo tiempo, la respuesta debe enseñar responsabilidad.</p>
+<ul>
+<li>Toda medida restaurativa debe tener una función educativa y formativa.</li>
+<li>Debe fortalecer valores relacionados con el bien común.</li>
+<li>Ninguna medida puede expulsar al estudiante del sistema educativo.</li>
+<li>No pueden aplicarse sanciones que vulneren el derecho a la educación secundaria.</li>
+<li>Deben priorizarse el diálogo, la mediación y los círculos proactivos.</li>
+<li>Las consecuencias deben ser educativas, graduales y proporcionales a lo ocurrido.</li>
+<li>Cuando se convoca a la familia, se busca comprometerla en la situación y escuchar su opinión y su versión de los hechos.</li>
+</ul>
+<p>Si la transgresión fue cometida por docentes o personal no docente, se aplican las leyes y normas laborales correspondientes, entre ellas el Estatuto del Trabajador de la Educación de La Pampa y otras leyes provinciales y nacionales.</p>
+</section>
+
+<section class="card" id="garantias">
+<h2>7. Derechos y garantías ante una transgresión</h2>
+<p>Cuando se debe tomar una decisión sobre la situación de un estudiante, deben respetarse siempre estos derechos:</p>
+<div class="table-wrap"><table><thead><tr><th>Derecho o garantía</th><th>¿Qué significa?</th></tr></thead><tbody>
+<tr><td><strong>Interés superior</strong></td><td>Toda intervención debe buscar principalmente el bienestar y la protección del estudiante, que es una persona con derechos.</td></tr>
+<tr><td><strong>Derecho a ser oído</strong></td><td>El estudiante puede expresar libremente su opinión y debe ser tenido en cuenta. Puede hacerlo de manera oral, escrita, mediante lengua de señas u otros sistemas de comunicación. Si habla oralmente o usa otro sistema, debe dejarse constancia en un acta.</td></tr>
+<tr><td><strong>Principio de inocencia</strong></td><td>Debe considerarse inocente mientras no se demuestre que fue responsable de la conducta.</td></tr>
+<tr><td><strong>Debido proceso</strong></td><td>El procedimiento debe respetar reglas mínimas para llegar a una decisión justa y equilibrada.</td></tr>
+<tr><td><strong>Información y defensa</strong></td><td>Debe saber qué conducta se le atribuye, cómo será escuchado, cómo puede explicar su versión, presentar un descargo y ofrecer pruebas.</td></tr>
+</tbody></table></div>
+<div class="clave"><strong>Un derecho que nunca se pierde</strong>Toda persona de la comunidad educativa tiene derecho a ser escuchada y a explicar lo ocurrido desde su propia perspectiva.</div>
+</section>
+
+<section class="card" id="contexto">
+<h2>8. ¿Cómo se analiza una transgresión?</h2>
+<p>No alcanza con decir “se incumplió una norma”. Es necesario analizar el contexto para actuar con claridad, reparar el daño y restaurar las relaciones.</p>
+<h3>Se observa:</h3>
+<ul>
+<li><strong>La forma de actuación:</strong> si fue una acción directa o indirecta, una expresión verbal inadecuada o el uso de redes sociales o tecnologías para vulnerar derechos.</li>
+<li><strong>La omisión:</strong> si la persona tenía el deber de actuar y no lo hizo.</li>
+<li><strong>La gravedad del daño:</strong> cuánto perjuicio provocó la acción o la falta de acción.</li>
+<li><strong>La gravedad del riesgo:</strong> qué peligro generó para la integridad física, moral o psicológica de las personas.</li>
+<li><strong>A quién afectó:</strong> a la propia persona, a terceros o a la escuela, incluyendo el edificio, los muebles, la identidad o la imagen institucional.</li>
+</ul>
+</section>
+
+<section class="card" id="categorias">
+<h2>9. Categorías de transgresiones</h2>
+<div class="table-wrap"><table><thead><tr><th>Categoría</th><th>Descripción</th></tr></thead><tbody>
+<tr><td><strong>Leves</strong></td><td>Acciones que provocan daños leves a compañeros, adultos o a la institución.</td></tr>
+<tr><td><strong>Moderadas</strong></td><td>Acciones que provocan un daño moderado a compañeros, adultos o a la institución.</td></tr>
+<tr><td><strong>Graves y extremadamente graves</strong></td><td>Acciones que causan daños de mayor intensidad o generan un peligro claro para la integridad física, moral o psicológica propia o de otras personas. También incluyen los límites innegociables.</td></tr>
+</tbody></table></div>
+<div class="nota"><strong>Una dificultad del texto</strong>El Régimen usa las palabras <em>leve</em>, <em>moderada</em> y <em>grave</em>, pero no presenta una lista exacta que coloque automáticamente cada conducta en una categoría. Algo que parece leve para una persona podría parecer moderado para otra si no se explican los criterios.</div>
+<p>Esto no significa que la escuela pueda decidir de cualquier manera. La categoría no debe depender solamente de una opinión personal ni del nombre de la conducta. Debe analizarse la <strong>situación completa</strong> y respetarse el derecho de todas las personas a ser escuchadas.</p>
+<h3>Preguntas que ayudan a clasificar con mayor justicia</h3>
+<div class="criterios">
+<div class="criterio"><strong>¿Qué daño produjo?</strong>¿Fue pequeño, importante o muy intenso? ¿Afectó la integridad física, moral o psicológica?</div>
+<div class="criterio"><strong>¿Qué riesgo generó?</strong>¿Puso en peligro a alguien, aunque finalmente no haya ocurrido un daño?</div>
+<div class="criterio"><strong>¿Fue aislado o repetido?</strong>Una acción que se repite puede producir un daño mucho mayor.</div>
+<div class="criterio"><strong>¿Hubo intención?</strong>Se analiza si fue accidental, impulsivo o realizado con intención de dañar.</div>
+<div class="criterio"><strong>¿A quién afectó?</strong>Puede afectar a la propia persona, a otras personas o a la escuela y sus bienes.</div>
+<div class="criterio"><strong>¿Qué ocurrió después?</strong>Se considera si se reconoció el daño, se colaboró y existe disposición para repararlo.</div>
+</div>
+<div class="idea"><strong>La conducta sola no siempre alcanza.</strong>Por ejemplo, “burlarse” no tiene siempre la misma gravedad: no es igual un comentario aislado que se reconoce y repara, que un hostigamiento repetido durante meses o una humillación difundida en redes. La clasificación se hace según el daño, el riesgo, la repetición y el contexto.</div>
+<h3>Límites innegociables</h3>
+<p>Son acciones que atacan gravemente la dignidad o los derechos de las personas con intención de causar daño. El documento menciona:</p>
+<ul>
+<li>amenazas o acciones contra la vida de otras personas;</li>
+<li>lesiones gravísimas a la integridad física o psicológica;</li>
+<li>uso de armas;</li>
+<li>delitos contra la integridad sexual;</li>
+<li>comercialización de sustancias prohibidas dentro de la escuela.</li>
+</ul>
+<div class="alerta"><strong>Ante un límite innegociable</strong>El CEC debe reunirse de manera extraordinaria. El Equipo de Gestión puede tomar medidas inmediatas de protección de derechos, incluida una suspensión preventiva de las personas involucradas, para proteger su integridad física y de acuerdo con la Guía Provincial de intervención.</div>
+</section>
+
+<section class="card" id="practica">
+<h2>10. Práctica autocorregible: ¿cómo clasificarías cada situación?</h2>
+<div class="quiz-intro"><strong>Antes de responder:</strong> elegí la categoría más razonable según los datos que presenta cada caso. En la vida real no se decide automáticamente: primero deben escucharse las versiones, comprobarse lo sucedido y analizarse el daño, el riesgo, la repetición y el contexto.</div>
+<form id="quizForm">
+<div class="question" data-answer="leve" data-explanation="Es una situación aislada, sin intención de dañar y con un daño material pequeño. Debe reconocerse y repararse, pero con los datos dados la clasificación inicial más razonable es leve."><h3>1. Al mover una mochila sin mirar, un estudiante tira una cartuchera y rompe accidentalmente una regla. Reconoce lo ocurrido y se ofrece a reponerla.</h3><div class="options"><label><input type="radio" name="q1" value="leve"> Leve</label><label><input type="radio" name="q1" value="moderada"> Moderada</label><label><input type="radio" name="q1" value="grave"> Grave</label><label><input type="radio" name="q1" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="moderada" data-explanation="La burla es repetida y ya produjo un daño emocional visible. La repetición aumenta la gravedad y requiere intervención, diálogo, reparación y posiblemente participación familiar."><h3>2. Durante varias semanas, un grupo se burla del modo de hablar de un compañero. Él pide que se detengan, pero continúan y deja de participar en clase.</h3><div class="options"><label><input type="radio" name="q2" value="leve"> Leve</label><label><input type="radio" name="q2" value="moderada"> Moderada</label><label><input type="radio" name="q2" value="grave"> Grave</label><label><input type="radio" name="q2" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="grave" data-explanation="Hay una agresión física intencional y un riesgo claro para la integridad de otra persona. No se menciona una lesión gravísima ni otro límite innegociable, por eso la mejor clasificación con estos datos es grave."><h3>3. En una discusión, un estudiante empuja deliberadamente a otro cerca de una escalera. La persona logra sostenerse y no cae.</h3><div class="options"><label><input type="radio" name="q3" value="leve"> Leve</label><label><input type="radio" name="q3" value="moderada"> Moderada</label><label><input type="radio" name="q3" value="grave"> Grave</label><label><input type="radio" name="q3" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="innegociable" data-explanation="El uso de armas aparece expresamente en el Régimen como un límite innegociable, aunque no se haya producido una lesión."><h3>4. Una persona lleva un arma a la escuela y la muestra para intimidar a otros estudiantes.</h3><div class="options"><label><input type="radio" name="q4" value="leve"> Leve</label><label><input type="radio" name="q4" value="moderada"> Moderada</label><label><input type="radio" name="q4" value="grave"> Grave</label><label><input type="radio" name="q4" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="leve" data-explanation="Se trata de un incumplimiento aislado, sin daño intenso ni riesgo importante. Debe conversarse y corregirse, pero la respuesta inicial debe ser educativa y proporcional."><h3>5. Por primera vez, un estudiante interrumpe varias veces una explicación hablando en voz alta. Cuando se le señala, escucha y modifica su conducta.</h3><div class="options"><label><input type="radio" name="q5" value="leve"> Leve</label><label><input type="radio" name="q5" value="moderada"> Moderada</label><label><input type="radio" name="q5" value="grave"> Grave</label><label><input type="radio" name="q5" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="moderada" data-explanation="Hay daño intencional a un bien común y perjuicio para el trabajo de otras personas. No aparece un peligro grave para la integridad, pero requiere reparación y un compromiso claro."><h3>6. Un estudiante raya intencionalmente una mesa recién reparada y escribe el nombre de un compañero para responsabilizarlo.</h3><div class="options"><label><input type="radio" name="q6" value="leve"> Leve</label><label><input type="radio" name="q6" value="moderada"> Moderada</label><label><input type="radio" name="q6" value="grave"> Grave</label><label><input type="radio" name="q6" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="grave" data-explanation="Difundir una humillación en redes amplía el daño, vulnera la intimidad y puede producir un impacto psicológico importante. Con estos datos corresponde considerarla grave, aunque el análisis real debe comprobar el impacto y escuchar a todos."><h3>7. Sin permiso, una estudiante graba a una compañera llorando, agrega comentarios humillantes y comparte el video en varios grupos.</h3><div class="options"><label><input type="radio" name="q7" value="leve"> Leve</label><label><input type="radio" name="q7" value="moderada"> Moderada</label><label><input type="radio" name="q7" value="grave"> Grave</label><label><input type="radio" name="q7" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="innegociable" data-explanation="La comercialización de sustancias prohibidas dentro de la escuela figura expresamente como un límite innegociable."><h3>8. Un estudiante vende dentro de la escuela una sustancia prohibida.</h3><div class="options"><label><input type="radio" name="q8" value="leve"> Leve</label><label><input type="radio" name="q8" value="moderada"> Moderada</label><label><input type="radio" name="q8" value="grave"> Grave</label><label><input type="radio" name="q8" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="moderada" data-explanation="Negarse repetidamente a cumplir una responsabilidad de cuidado, después de haber sido advertido, afecta el trabajo colectivo. La repetición y la omisión justifican una categoría mayor que leve."><h3>9. Durante varios días, un grupo deja basura en el aula a propósito y se niega a retirarla, aunque conoce el acuerdo y ya se conversó sobre el tema.</h3><div class="options"><label><input type="radio" name="q9" value="leve"> Leve</label><label><input type="radio" name="q9" value="moderada"> Moderada</label><label><input type="radio" name="q9" value="grave"> Grave</label><label><input type="radio" name="q9" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="innegociable" data-explanation="Una amenaza que atenta contra la vida aparece expresamente entre los límites innegociables. Deben activarse de inmediato las medidas de protección correspondientes."><h3>10. Una persona amenaza seriamente con matar a un integrante de la comunidad educativa y describe cómo piensa hacerlo.</h3><div class="options"><label><input type="radio" name="q10" value="leve"> Leve</label><label><input type="radio" name="q10" value="moderada"> Moderada</label><label><input type="radio" name="q10" value="grave"> Grave</label><label><input type="radio" name="q10" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="grave" data-explanation="Bloquear una salida de emergencia genera un riesgo físico importante para muchas personas, aunque no haya ocurrido un incendio. La gravedad también se analiza por el riesgo creado, no solo por el daño final."><h3>11. Para hacer una broma, varios estudiantes traban intencionalmente una salida de emergencia durante una actividad con muchas personas.</h3><div class="options"><label><input type="radio" name="q11" value="leve"> Leve</label><label><input type="radio" name="q11" value="moderada"> Moderada</label><label><input type="radio" name="q11" value="grave"> Grave</label><label><input type="radio" name="q11" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="question" data-answer="leve" data-explanation="El comentario fue inadecuado y debe repararse, pero fue aislado, se reconoció de inmediato y no se describen repetición, riesgo ni daño intenso. Por eso la clasificación inicial más razonable es leve."><h3>12. En una discusión, una estudiante hace un comentario ofensivo. Al advertir el daño, se detiene, pide disculpas y acepta conversar con la persona afectada.</h3><div class="options"><label><input type="radio" name="q12" value="leve"> Leve</label><label><input type="radio" name="q12" value="moderada"> Moderada</label><label><input type="radio" name="q12" value="grave"> Grave</label><label><input type="radio" name="q12" value="innegociable"> Límite innegociable</label></div><div class="feedback"></div></div>
+<div class="quiz-actions"><button type="button" class="btn btn-primary" onclick="corregirQuiz()">Corregir respuestas</button><button type="button" class="btn btn-secondary" onclick="reiniciarQuiz()">Volver a intentar</button></div>
+<div id="score" class="score" aria-live="polite"></div>
+</form>
+<div class="clave"><strong>Conclusión</strong>Dos acciones parecidas pueden recibir clasificaciones diferentes si cambian la intención, la repetición, el daño o el riesgo. Por eso las categorías orientan el análisis, pero no reemplazan la escucha ni una decisión fundada.</div>
+</section>
+
+<section class="card" id="medidas">
+<h2>11. Acciones y modalidades ante las transgresiones</h2>
+<h3>Transgresiones leves</h3>
+<p>Se trabajan mediante espacios de escucha activa, diálogos restaurativos, círculos proactivos y otras formas de conversación y reflexión.</p>
+<h3>Transgresiones moderadas</h3>
+<p>Además de la escucha y el diálogo, pueden utilizarse acciones restaurativas, mediación, reuniones con las familias o con otros integrantes de la comunidad, actas compromiso y acciones de reciprocidad.</p>
+<h3>Transgresiones graves y extremadamente graves</h3>
+<p>Siempre debe comenzarse con espacios de diálogo y escucha activa con estudiantes y docentes involucrados. Cuando hay estudiantes implicados, deben convocarse sus referentes familiares, las personas responsables y, cuando sea útil, otros actores de la comunidad.</p>
+<p>Se deben realizar actas y dejar por escrito los compromisos asumidos por cada parte. Algunas situaciones también deben abordarse según la Guía Provincial de Orientación para la Intervención en las Instituciones Educativas.</p>
+<h3>Medidas excepcionales</h3>
+<p>Debe analizarse cuidadosamente el contexto antes de aplicar una medida excepcional, como un cambio de turno u otra acción adecuada.</p>
+<div class="alerta"><strong>Lo que no puede hacerse</strong>No se puede usar como sanción una medida que haga perder la regularidad escolar ni que afecte las calificaciones académicas.</div>
+<p>El cambio de escuela solo puede considerarse cuando la situación es tan grave que no existe otra opción. Debe ser analizado por las autoridades educativas y los equipos de apoyo.</p>
+<p>Si se decide ese cambio, debe garantizarse inmediatamente una vacante en otra escuela. Se intentará mantener el mismo plan de estudios o uno similar, evitar equivalencias innecesarias y asegurar que la nueva escuela sea accesible desde el domicilio. Si esto no fuera posible, deben buscarse estrategias para que el estudiante continúe sus estudios secundarios.</p>
+</section>
+
+<section class="card" id="esi">
+<h2>12. Participación estudiantil y acciones de ESI</h2>
+<p>La participación de los estudiantes en las acciones transversales de la Educación Secundaria crea espacios de diálogo para expresar e identificar preocupaciones, necesidades e inquietudes de adolescentes y jóvenes.</p>
+<p>Para que puedan conocer y ejercer sus derechos y recibir acompañamiento cuando esos derechos son vulnerados, la escuela debe generar herramientas que permitan una participación activa y verdadera.</p>
+<p>El texto menciona, entre otros temas, la prevención de la violencia de género y la interrupción voluntaria del embarazo (IVE). También sostiene que debe garantizarse el acceso a información y a una educación que aborde la sexualidad desde una mirada integral.</p>
+<p>Deben crearse formas de participación directa para trabajar los contenidos de Educación Sexual Integral según las necesidades e inquietudes de los estudiantes.</p>
+<h3>Equipos de Referentes Estudiantiles de ESI</h3>
+<p>Una posibilidad es formar equipos de estudiantes que, acompañados por adultos de la escuela, profesionales de la salud u organizaciones sociales, elaboren proyectos con sus compañeros y para sus compañeros.</p>
+<p>Su objetivo es promover prácticas de cuidado en la escuela en coordinación con directivos y docentes. Pueden trabajar sobre consumos problemáticos, prevención del suicidio, prevención de la violencia de género, IVE y otras temáticas vinculadas con la ESI.</p>
+<div class="nota"><strong>Importante sobre el material original</strong>El fragmento compartido termina cuando comienza el apartado “Pautas para la presentación de los AEC”. Como el resto de ese apartado no aparece en el archivo, no se agregó información para evitar inventarla.</div>
+</section>
+
+<section class="card" id="glosario">
+<h2>13. Glosario de palabras importantes</h2>
+<dl class="glosario">
+<dt>AEC</dt><dd>Acuerdos Escolares de Convivencia.</dd>
+<dt>CA</dt><dd>Consejo de Aula: espacio de participación y diálogo del curso.</dd>
+<dt>CEC</dt><dd>Consejo Escolar de Convivencia: espacio institucional que participa en temas y decisiones de convivencia.</dd>
+<dt>Corresponsabilidad</dt><dd>Responsabilidad compartida entre varias personas.</dd>
+<dt>Práctica restaurativa</dt><dd>Forma de abordar un conflicto que busca escuchar, comprender, asumir responsabilidades, reparar el daño y reconstruir relaciones.</dd>
+<dt>Transgresión</dt><dd>Incumplimiento de una norma o acuerdo.</dd>
+<dt>Omisión</dt><dd>No actuar cuando existía la obligación o responsabilidad de hacerlo.</dd>
+<dt>Mediación</dt><dd>Proceso en el que una persona ayuda a otras a dialogar y buscar una solución.</dd>
+<dt>Acta compromiso</dt><dd>Documento escrito donde se deja constancia de lo ocurrido y de los compromisos asumidos.</dd>
+<dt>Descargo</dt><dd>Explicación o defensa que una persona presenta desde su propia versión de los hechos.</dd>
+<dt>Gradual y proporcional</dt><dd>La consecuencia debe aumentar según la gravedad y guardar relación con el daño causado.</dd>
+</dl>
+</section>
+
+<section class="card" id="recordar">
+<h2>14. Lo más importante para recordar</h2>
+<ul class="checklist">
+<li>Los AEC son el marco completo de convivencia; las normas concretas forman parte de ellos.</li>
+<li>Los estudiantes son personas con derechos y deben ser escuchados.</li>
+<li>Toda la comunidad educativa participa y tiene responsabilidades.</li>
+<li>Las normas deben ser democráticas y respetar las leyes.</li>
+<li>Los conflictos pueden convertirse en oportunidades para aprender.</li>
+<li>Las consecuencias deben enseñar, ser graduales y proporcionales.</li>
+<li>Quien causa un daño debe comprenderlo y participar en su reparación.</li>
+<li>Ninguna sanción puede quitar el derecho a continuar la educación secundaria.</li>
+<li>Las calificaciones no pueden utilizarse como castigo por problemas de convivencia.</li>
+<li>La participación estudiantil es necesaria para construir una escuela más justa y segura.</li>
+</ul>
+<h3>Para pensar en clase</h3>
+<ol class="preguntas">
+<li>¿Qué diferencia hay entre castigar a alguien y ayudarlo a responsabilizarse y reparar?</li>
+<li>¿Por qué las normas no deberían cumplirse solamente por miedo?</li>
+<li>¿Qué responsabilidades concretas tienen los estudiantes en la convivencia?</li>
+<li>¿Por qué es importante escuchar todas las versiones antes de decidir?</li>
+<li>¿Qué acuerdo de nuestro curso debería revisarse o explicarse mejor?</li>
+</ol>
+<p class="fuente"><strong>Fuente de base:</strong> fragmento del Régimen Académico para el fortalecimiento de la Educación Secundaria, apartado sobre Acuerdos Escolares de Convivencia. El contenido fue reformulado en lenguaje accesible, conservando las ideas y el orden general del documento compartido.</p>
+</section>
+</main>
+</div>
+<a class="top" href="#inicio" aria-label="Volver arriba">↑</a>
+<footer>Material educativo de lectura y trabajo — 3.er año</footer>
+<script>
+function nombreCategoria(valor){return {leve:'Leve',moderada:'Moderada',grave:'Grave',innegociable:'Límite innegociable'}[valor]||valor;}
+function corregirQuiz(){
+  const preguntas=[...document.querySelectorAll('.question')];
+  let correctas=0, respondidas=0;
+  preguntas.forEach((q,i)=>{
+    const elegida=q.querySelector('input[type="radio"]:checked');
+    const fb=q.querySelector('.feedback');
+    fb.className='feedback';
+    if(!elegida){fb.textContent='Todavía no elegiste una opción.';fb.classList.add('bad');return;}
+    respondidas++;
+    const bien=elegida.value===q.dataset.answer;
+    if(bien){correctas++;fb.innerHTML='<strong>Correcto.</strong> '+q.dataset.explanation;fb.classList.add('ok');}
+    else{fb.innerHTML='<strong>Revisemos.</strong> La respuesta más razonable es <strong>'+nombreCategoria(q.dataset.answer)+'</strong>. '+q.dataset.explanation;fb.classList.add('bad');}
+  });
+  const score=document.getElementById('score');
+  score.classList.add('show');
+  score.textContent='Resultado: '+correctas+' de '+preguntas.length+' correctas. Respondidas: '+respondidas+'. Leé las explicaciones: muestran qué criterios se tuvieron en cuenta.';
+  score.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function reiniciarQuiz(){
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.feedback').forEach(f=>{f.className='feedback';f.textContent='';});
+  const score=document.getElementById('score');score.className='score';score.textContent='';
+  document.getElementById('practica').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
